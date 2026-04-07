@@ -1,0 +1,55 @@
+# Binaries
+agentforge
+agentforge.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build artifacts
+/vendor/
+*.test
+*.out
+coverage.txt
+coverage.html
+*.prof
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Generated runtime artifacts (user output from running agentforge)
+# These are generated per-project and should not be committed to the tool repo.
+# Uncomment if this repo is also the target project:
+# .agentforge/
+# prompts/*.prompt.md
+# scenarios/*.yaml
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
+*.log
